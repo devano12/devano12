@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Devano Saputra 👋
 
-<!--
-**devano12/devano12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+- 🌐 Website: [devano12.github.io](https://devano12.github.io)
+- 🔗 Domain: [devanosaputra.is-a.dev](https://devanosaputra.is-a.dev)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Repositories
+
+- **[devano12.github.io](https://github.com/devano12/devano12.github.io)** — Personal portfolio & case studies website
+- **[TAS](https://github.com/devano12/TAS)** — Full-stack web application project (frontend & backend)
+- **[Kryptex-miner](https://github.com/devano12/Kryptex-miner)** — Crypto mining utility & resources
+
+## GitHub Stats
+
+![devano12's GitHub stats](https://github-readme-stats.vercel.app/api?username=devano12&show_icons=true&theme=transparent)
